@@ -86,6 +86,23 @@ The models were evaluated using:
 
 The project also explored adjusting the classification threshold to improve churn detection.
 
+### Final Model Evaluation
+
+**Selected Model:** Random Forest Classifier  
+**Decision Threshold:** 0.40  
+**Evaluation Dataset:** Held-out Test Set
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 78% |
+| Churn Precision | 57% |
+| Churn Recall | 65% |
+| Churn F1-score | 61% |
+
+The model identifies approximately 65% of actual churners, helping businesses prioritize customers for retention campaigns.
+
+The decision threshold was selected using validation data, and final performance was measured on the held-out test set.
+
 ### Exploratory Model Results
 
 | Model | Threshold | Accuracy | Churn Precision | Churn Recall | Churn F1 |
