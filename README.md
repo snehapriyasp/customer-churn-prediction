@@ -114,6 +114,8 @@ The decision threshold was selected using validation data, and final performance
 
 *These are exploratory test-set results. Threshold selection and final evaluation should be completed using separate validation and holdout data before reporting definitive model performance.*
 
+
+
 ## Feature Importance
 
 The Random Forest model identified several important features associated with churn prediction:
@@ -210,6 +212,17 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+
+
+### Model Limitations
+
+- The model is trained on historical telecom customer data, so its performance may vary across different businesses or customer populations.
+- Churn predictions represent probabilities, not guaranteed customer behavior.
+- The model identifies patterns associated with churn but does not establish causal relationships.
+- False positives may lead to unnecessary retention offers, while false negatives may result in missed opportunities to retain customers.
+- Model performance should be monitored and periodically evaluated as customer behavior changes.
+
+
 
 ## Future Improvements
 
