@@ -308,11 +308,11 @@ if submitted:
 
     processed_customer = preprocessor.transform(customer)
 
-    prediction = model.predict(processed_customer)[0]
-
     probability = float(
         model.predict_proba(processed_customer)[0][1]
     )
+    prediction = "Yes" if probability >= 0.40 else "No"
+    
 
     # Risk categories
     if probability >= 0.60:
