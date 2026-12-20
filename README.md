@@ -2,6 +2,10 @@
 
 # Customer Churn Prediction and Retention Analysis
 
+## Project Dashboard
+
+![Customer Churn Prediction Dashboard](dashboard.png)
+
 ## Project Overview
 
 Customer churn is a major challenge for subscription-based businesses. Losing customers can reduce revenue and increase the cost of acquiring new customers.
